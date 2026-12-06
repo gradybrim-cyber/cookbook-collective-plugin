@@ -1,0 +1,20 @@
+{
+  "name": "cookbook-collective",
+  "interface": {
+    "displayName": "Cookbook Collective"
+  },
+  "plugins": [
+    {
+      "name": "cookbook-collective",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cookbook-collective"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

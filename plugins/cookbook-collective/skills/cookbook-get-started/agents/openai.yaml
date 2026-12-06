@@ -1,0 +1,7 @@
+dependencies:
+  tools:
+    - type: mcp
+      value: cookbook-collective
+      description: Cookbook Collective kitchen data and meal plans
+      transport: streamable_http
+      url: https://cookbookcollective.app/mcp

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cookbook-collective",
+  "version": "1.1.1",
+  "description": "Save recipes, plan meals, and manage groceries and prep in Cookbook Collective.",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/cookbook-get-started/SKILL.md",
+      "interface": {
+        "displayName": "Cookbook Collective",
+        "shortDescription": "Plan meals with your kitchen",
+        "longDescription": "Connect your Cookbook Collective kitchen to save recipes, plan meals, and manage groceries and prep tasks with an AI agent. Changes sync through the phone app.",
+        "developerName": "Cookbook Collective",
+        "category": "Productivity",
+        "capabilities": ["Save recipes", "Plan meals", "Manage groceries and prep"],
+        "websiteURL": "https://cookbookcollective.app",
+        "privacyPolicyURL": "https://cookbookcollective.app/privacy",
+        "defaultPrompt": [
+          "Set up my Cookbook Collective kitchen and weekly planning reminder",
+          "Help me plan next week's meals",
+          "Show me my grocery list"
+        ]
+      }
+    }
+  }
+}
